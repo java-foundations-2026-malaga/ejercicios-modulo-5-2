@@ -4,7 +4,7 @@ public class Actividad05 {
     public static void main(String[] args) {
         int x = 0;
         int y = 10;
-        boolean result = (y / x) > 2 && x != 0;
+        boolean result = x != 0 && (y / x) > 2;
         System.out.println("Condición segura: " + result);
     }
 }
